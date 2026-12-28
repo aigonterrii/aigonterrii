@@ -5,7 +5,7 @@
 
 Here are some ideas to get you started:
 
-- 🔭 I’m currently working on NEW ALBOM
+- 🔭 I’m currently working on NEW ALBUM
 - 👯 I’m looking to collaborate on 9MICE
 - 💬 Ask me about VIPERR 
 - 😄 Pronouns: WE, HE, OUR
